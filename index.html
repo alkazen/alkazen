@@ -1,204 +1,314 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Event Organizer'Kafi</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kafi Event Organizer</title>
 
-<!-- LINK CSS -->
-<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <h2 class="logo">Kafi Event Organizer</h2>
 
-<header>
-    <nav>
-        <h2>EventKu</h2>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#layanan">Layanan</a></li>
-            <li><a href="#form">Daftar</a></li>
-        </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#pendaftaran">Pendaftaran</a></li>
+        <li><a href="#item-dinamis">Daftar Item</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<main>
-
-<section>
-    <h1>Selamat Datang di Event Organizer</h1><section class="hero">
-
-    <div class="hero-text">
-        <h1>Wujudkan Event Impianmu Bersama Kami 🎉</h1>
+  <main>
+    <section class="hero container" id="beranda">
+      <div class="hero-text">
+        <span class="section-tag">Event Organizer Modern</span>
+        <h1>Wujudkan acara yang rapi, hangat, dan berkesan bersama tim yang tepat.</h1>
         <p>
-            Kami adalah Event Organizer profesional yang siap membantu Anda
-            menciptakan momen tak terlupakan. Dari pernikahan elegan,
-            ulang tahun meriah, hingga event perusahaan yang berkelas —
-            semua kami tangani dengan penuh kreativitas dan detail.
+          Kafi Event Organizer siap membantu berbagai kebutuhan acara seperti pernikahan,
+          ulang tahun, seminar, gathering, hingga festival dengan konsep visual yang modern
+          dan pelaksanaan yang tertata.
         </p>
-        <button>Mulai Sekarang</button>
+
+        <div class="hero-action">
+          <a href="#pendaftaran" class="btn btn-primary">Daftar Sekarang</a>
+          <a href="#layanan" class="btn btn-secondary">Lihat Layanan</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80" alt="Suasana acara event organizer">
+      </div>
+    </section>
+
+    <section class="stats container">
+      <article class="stat-box">
+        <h3>120+</h3>
+        <p>Acara telah ditangani dengan persiapan yang terarah dan hasil yang memuaskan.</p>
+      </article>
+
+      <article class="stat-box">
+        <h3>45+</h3>
+        <p>Rekan vendor aktif siap mendukung dekorasi, dokumentasi, dan kebutuhan teknis.</p>
+      </article>
+
+      <article class="stat-box">
+        <h3>98%</h3>
+        <p>Tingkat kepuasan klien berdasarkan pengalaman kerja sama pada berbagai event.</p>
+      </article>
+    </section>
+
+    <section class="services container" id="layanan">
+      <div class="section-title">
+        <span class="section-tag">Paket Event</span>
+        <h2>Pilihan layanan yang bisa disesuaikan dengan konsep acara Anda</h2>
+        <p>
+          Setiap paket dirancang agar nyaman dilihat di desktop maupun mobile dan tetap tampil rapi dengan layout Flexbox.
+        </p>
+      </div>
+
+      <div class="card-container">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Paket wedding intimate">
+          <div class="card-body">
+            <span class="card-badge">Pernikahan</span>
+            <h3>Wedding Intimate</h3>
+            <p>Paket pernikahan dengan suasana hangat, dekorasi elegan, dan susunan acara yang tertib dari awal sampai akhir.</p>
+            <h4 class="price">Rp 18.000.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=900&q=80" alt="Paket birthday celebration">
+          <div class="card-body">
+            <span class="card-badge">Perayaan</span>
+            <h3>Birthday Celebration</h3>
+            <p>Acara ulang tahun yang meriah dengan tema dekorasi menarik, hiburan interaktif, dan area foto yang estetik.</p>
+            <h4 class="price">Rp 6.500.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+          </div>
+        </article>
+
+        <article class="card">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" alt="Paket engagement">
+        <div class="card-body">
+            <span class="card-badge">Lamaran</span>
+            <h3>Engagement</h3>
+            <p>Acara lamaran yang hangat dan elegan dengan dekorasi manis, pengaturan tempat yang rapi, serta suasana yang intim bersama keluarga.</p>
+            <h4 class="price">Rp 12.000.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+        </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80" alt="Paket seminar dan workshop">
+          <div class="card-body">
+            <span class="card-badge">Edukasi</span>
+            <h3>Seminar & Workshop</h3>
+            <p>Dirancang untuk kampus, komunitas, dan pelatihan dengan pengaturan peserta, perlengkapan, dan rundown yang jelas.</p>
+            <h4 class="price">Rp 9.000.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80" alt="Paket graduation party">
+          <div class="card-body">
+            <span class="card-badge">Selebrasi</span>
+            <h3>Graduation Party</h3>
+            <p>Perayaan kelulusan dengan area foto, dekorasi kekinian, dan suasana acara yang lebih akrab dan menyenangkan.</p>
+            <h4 class="price">Rp 7.500.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="Paket festival organizer">
+          <div class="card-body">
+            <span class="card-badge">Skala Besar</span>
+            <h3>Festival Organizer</h3>
+            <p>Penanganan acara besar dengan koordinasi vendor, tenant, pengisi acara, dan alur pengunjung yang lebih tertata.</p>
+            <h4 class="price">Rp 28.000.000</h4>
+            <button class="order-btn" type="button">Pesan Paket</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about container">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Tim event organizer">
+      </div>
+
+      <div class="about-text">
+        <span class="section-tag">Tentang Kami</span>
+        <h2>Setiap acara kami kelola dengan detail yang lebih terarah.</h2>
+        <p>
+          Kami percaya acara yang baik bukan hanya soal dekorasi, tetapi juga soal alur,
+          komunikasi, dan kenyamanan seluruh tamu yang hadir.
+        </p>
+        <p>
+          Karena itu, kami menggabungkan konsep visual yang menarik dengan pengelolaan acara
+          yang lebih disiplin agar hasilnya terlihat rapi dan tetap terasa hangat.
+        </p>
+      </div>
+    </section>
+
+    <section class="form-section container" id="pendaftaran">
+      <div class="section-title">
+        <span class="section-tag">Form Pendaftaran</span>
+        <h2>Pendaftaran peserta acara</h2>
+        <p>
+          Form ini menggunakan beberapa jenis input yang berbeda dan telah disiapkan dengan validasi agar data lebih teratur.
+        </p>
+      </div>
+
+      <form id="eventForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+            <small class="error" id="errNama"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="contoh@email.com" required>
+            <small class="error" id="errEmail"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon</label>
+            <input type="number" id="telepon" placeholder="Masukkan nomor telepon" min="1" required>
+            <small class="error" id="errTelepon"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="kode">Kode Registrasi</label>
+            <input type="password" id="kode" placeholder="Minimal 6 karakter" minlength="6" required>
+            <small class="error" id="errKode"></small>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="jenisEvent">Jenis Event</label>
+            <select id="jenisEvent" required>
+              <option value="">-- Pilih jenis event --</option>
+              <option value="Wedding Intimate">Wedding Intimate</option>
+              <option value="Birthday Celebration">Birthday Celebration</option>
+              <option value="Product Launching">Product Launching</option>
+              <option value="Seminar & Workshop">Seminar & Workshop</option>
+              <option value="Festival Organizer">Festival Organizer</option>
+            </select>
+            <small class="error" id="errJenisEvent"></small>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Metode Pembayaran</label>
+            <div class="option-row">
+              <label class="option-item">
+                <input type="radio" name="pembayaran" value="Transfer Bank">
+                <span>Transfer Bank</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="pembayaran" value="E-Wallet">
+                <span>E-Wallet</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="pembayaran" value="Cash">
+                <span>Cash</span>
+              </label>
+            </div>
+            <small class="error" id="errPembayaran"></small>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Tambahan Fasilitas</label>
+            <div class="option-row">
+              <label class="option-item">
+                <input type="checkbox" id="dokumentasi">
+                <span>Dokumentasi</span>
+              </label>
+              <label class="option-item">
+                <input type="checkbox" id="catering">
+                <span>Catering</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">Kirim Pendaftaran</button>
+      </form>
+    </section>
+
+    <section class="dynamic-section container" id="item-dinamis">
+      <div class="section-title">
+        <span class="section-tag">Daftar Dinamis</span>
+        <h2>Item layanan yang dapat ditambah dan dihapus</h2>
+        <p>
+          Data ditampilkan dari array of object dan dapat diubah langsung tanpa perlu me-reload halaman.
+        </p>
+      </div>
+
+      <div class="dynamic-box">
+        <div class="dynamic-input">
+          <input type="text" id="newItem" placeholder="Tambah item layanan baru">
+          <button type="button" class="btn btn-primary" id="addItemBtn">Tambah Item</button>
+        </div>
+
+        <div id="itemList" class="item-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <h3>Kafi Event Organizer</h3>
+        <p>
+          Membantu Anda merancang acara yang lebih tertata, nyaman, dan berkesan
+          dengan konsep modern untuk berbagai kebutuhan event.
+        </p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Contact Person</h4>
+        <ul>
+          <li><span>Nama</span><strong>Muhammad Rofi Alkafi Zen</strong></li>
+          <li><span>WhatsApp</span><strong>0821-8142-0842</strong></li>
+          <li><span>Email</span><strong>malkafizen@email.com</strong></li>
+          <li><span>Lokasi</span><strong>Medan-Tebing Tinggi, Sumatera Utara</strong></li>
+        </ul>
+      </div>
+
+      <div class="footer-box">
+        <h4>Navigasi Cepat</h4>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#pendaftaran">Pendaftaran</a></li>
+          <li><a href="#item-dinamis">Daftar Item</a></li>
+        </ul>
+      </div>
     </div>
 
-    <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30" alt="Event">
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kafi Event Organizer. Semua hak dilindungi.</p>
     </div>
+  </footer>
 
-</section>
-</section>
-
-<section id="layanan">
-    <h2>Layanan Kami</h2>
-    <div class="card-container">
-        <div class="card">Wedding Organizer</div>
-        <div class="card">Birthday Party</div>
-        <div class="card">Corporate Event</div>
-    </div>
-</section>
-
-<section id="form">
-    <h2>Pendaftaran Event</h2>
-    <form id="eventForm">
-
-        <label>Nama</label>
-        <input type="text" id="nama" required>
-        <div class="error" id="errNama"></div>
-
-        <label>Email</label>
-        <input type="email" id="email" required>
-        <div class="error" id="errEmail"></div>
-
-        <label>No HP</label>
-        <input type="number" id="hp" required>
-        <div class="error" id="errHp"></div>
-
-        <label>Jenis Event</label>
-        <select id="event">
-            <option value="">--Pilih--</option>
-            <option>Wedding</option>
-            <option>Birthday</option>
-        </select>
-        <div class="error" id="errEvent"></div>
-
-        <label>Metode Pembayaran</label><br>
-        <input type="radio" name="bayar" value="transfer"> Transfer
-        <input type="radio" name="bayar" value="cash"> Cash
-        <div class="error" id="errBayar"></div>
-
-        <br><br>
-        <button type="submit">Daftar</button>
-    </form>
-</section>
-
-<section>
-    <h2>Daftar Layanan Dinamis</h2>
-
-    <input type="text" id="newItem" placeholder="Tambah layanan">
-    <button onclick="addItem()">Tambah</button>
-
-    <div id="itemList"></div>
-</section>
-
-</main>
-
-<footer>
-    <p>&copy; 2026 Event Organizer</p>
-</footer>
-
-<!-- LINK JS -->
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
-</html><div class="card-container"><div class="card-container">
-
-    <div class="card">
-        <img src=".vscode/images.jpeg" alt="Wedding">
-        <h3>Wedding Organizer</h3>
-        <p>Acara pernikahan elegan dan berkesan</p>
-    </div>
-
-    <div class="card">
-        <img src=".vscode/download.jpeg" alt="Birthday">
-        <h3>Birthday Party</h3>
-        <p>Ulang tahun seru dan meriah</p>
-    </div>
-
-    <div class="card">
-        <img src=".vscode/corporate.webp" alt="Corporate">
-        <h3>Corporate Event</h3>
-        <p>Event profesional untuk perusahaan</p>
-    </div>
-
-</div><section class="about">
-
-    <div class="about-image">
-        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="About Us">
-    </div>
-
-    <div class="about-text">
-        <h2>Tentang Kami</h2>
-        <p>
-            EventKu adalah Event Organizer profesional yang berfokus pada
-            kualitas, kreativitas, dan kepuasan klien. Kami telah membantu
-            berbagai klien dalam menyelenggarakan acara spesial seperti
-            pernikahan, ulang tahun, hingga event perusahaan.
-        </p>
-
-        <p>
-            Dengan tim yang berpengalaman dan penuh dedikasi, kami selalu
-            memastikan setiap detail acara berjalan sempurna dan memberikan
-            pengalaman yang tak terlupakan.
-        </p>
-
-        <button>Pelajari Lebih Lanjut</button>
-    </div>
-
-</section><div class="card-container">
-
-    <div class="card">
-        <img src=".vscode/romantic-themed-wedding.webp" alt="Wedding">
-        <h3>Wedding Organizer</h3>
-        <p>Pernikahan elegan dengan konsep impian Anda.</p>
-
-        <h4 class="price">Rp 25.000.000</h4>
-        <button class="order-btn">Pesan Sekarang</button>
-    </div>
-
-    <div class="card">
-        <img src=".vscode/birthday.jpg" alt="Birthday">
-        <h3>Birthday Party</h3>
-        <p>Ulang tahun meriah dengan tema menarik.</p>
-
-        <h4 class="price">Rp 5.000.000</h4>
-        <button class="order-btn">Pesan Sekarang</button>
-    </div>
-
-    <div class="card">
-        <img src=".vscode/corporate2.webp" alt="Corporate">
-        <h3>Corporate Event</h3>
-        <p>Event profesional untuk perusahaan Anda.</p>
-
-        <h4 class="price">Rp 15.000.000</h4>
-        <button class="order-btn">Pesan Sekarang</button>
-    </div>
-
-</div><section class="contact" id="contact">
-
-    <h2>Kontak Kami</h2>
-
-    <div class="contact-container">
-
-        <div class="contact-info">
-            <p><strong>📍 Alamat:</strong> Medan,Sumatera Utara, Indonesia</p>
-            <p><strong>📞 Telepon:</strong> 0821-8142-0842</p>
-            <p><strong>📧 Email:</strong> malkafizen@email.com</p>
-        </div>
-
-        <div class="contact-map">
-            <iframe 
-                src="https://maps.google.com/maps?q=batam&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                width="100%" height="250" style="border:0;">
-            </iframe>
-        </div>
-
-    </div>
-
-</section>
+</html>
